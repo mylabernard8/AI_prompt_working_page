@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VisionBoard — soft, modern vision boards</title>
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h2>Gallery</h2>
+      <div id="boardsList" class="boards-list">
+        <!-- Saved boards will be listed here -->
+      </div>
+
+      <div class="controls">
+        <button id="newBoardBtn">New Blank Board</button>
+        <button id="saveBoardBtn" class="primary">Save Board</button>
+        <input id="boardName" placeholder="Board name (optional)" />
+        <label class="file-label">
+          <input id="imageInput" type="file" accept="image/*" multiple />
+          + Add image
+        </label>
+        <p class="hint">Tip: drag images from your desktop into the canvas too.</p>
+      </div>
+
+      <div class="footer">
+        <small>VisionBoard — lightweight local demo</small>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="main-header">
+        <h1>My Vision Board</h1>
+        <div class="toolbar">
+          <button id="fitBtn">Fit to View</button>
+          <button id="clearBtn">Clear Board</button>
+        </div>
+      </header>
+
+      <section class="canvas-wrap">
+        <div id="canvas" class="canvas" tabindex="0">
+          <!-- Items appear here as absolute-positioned elements -->
+          <div id="canvasPlaceholder" class="placeholder">Drop images here or use “+ Add image”</div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
